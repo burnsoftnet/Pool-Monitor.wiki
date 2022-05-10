@@ -6,7 +6,7 @@ Arduino Project to monitor PH and Temperature as well as outside temperature.  T
 
 ## Contents
 
-* [https://github.com/burnsoftnet/Pool-Monitor/wiki/Resources](Resources)
-* [https://github.com/burnsoftnet/Pool-Monitor/wiki/COMPONENTS-AND-SUPPLIES](COMPONENTS AND SUPPLIES)
-* [https://github.com/burnsoftnet/Pool-Monitor/wiki/Build-Cost](Build Cost)
-* [https://github.com/burnsoftnet/Pool-Monitor/wiki/Schematic](Schematic)
+* [Resources](Resources)
+* [COMPONENTS AND SUPPLIES](COMPONENTS-AND-SUPPLIES)
+* [Build Cost](Build-Cost)
+* [Schematic](Schematic)
